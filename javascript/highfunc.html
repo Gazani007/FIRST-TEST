@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <script>
+
+    function calculate(n1,add){
+        res=add(100,200)
+        console.log(res)
+    }
+
+    function add(a,b){
+        return a+b
+    }
+
+    calculate(10,add)
+
+    function applyoperation(a,b,operation){
+        return operation(a,b)
+    }
+    
+    function multiply(x,y){
+        return x*y
+    }
+
+    console.log(applyoperation(50,2,multiply))
+    console.log(applyoperation(20,3,multiply))
+    
+
+    </script>
+
+</head>
+<body>
+    
+</body>
+</html>

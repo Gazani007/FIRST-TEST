@@ -1,0 +1,128 @@
+*{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 25px;
+}
+
+body{
+    background-color:black;
+    color: #fff4ce;
+    background-image: url(./images/tanjiro-kamado-5120x2880-17622.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0px;
+ 
+
+}
+
+h1{
+    text-align: center;
+    font-size: 80px;
+    font-style: bold;
+    font-weight: bolder;
+}
+
+.heading{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    font-style: bold;
+    font-weight: 800;
+    line-height: 1.2rem;
+    text-align: center;
+}
+
+
+.para{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    
+}
+
+.A{
+    display: flex;
+    flex-wrap: wrap     ;
+ 
+}
+
+.B{
+    width: 40%;
+    border: 2px solid #fff4ce;
+    border-radius: 25px;
+    margin: 30px 20px;
+    padding: 20px;
+    background-color: rgba(255, 244, 206, 0.3);
+}
+
+.img{
+    border-radius: 20px;
+    width: 500px;
+}
+
+#footin{
+    margin: 0px 0px 0px 0px;
+    text-align: center;
+    font-style: bold;
+    font-weight: 200;
+    font-size: 5px;
+
+    color: rgb(223, 159, 42); 
+  
+}
+
+#foot {
+  width: 100%;
+  padding: 20px;
+  margin: 40px 0 0 0;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(6px); 
+  color: #ffda8c;
+  text-align: center;
+  
+  border-top: 1px solid rgba(255, 244, 204,0.3); 
+  
+}
+
+    
+
+
+#main{
+
+    border: 2px solid #fff4ce;
+    border-radius: 25px;
+    margin: 30px 20px;
+    padding: 20px;
+    background-color: rgba(255, 244, 206, 0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+
+}
+
+#picm{
+    width: 70%;
+}
+
+#nav{
+  display: flex;
+  justify-content: center;
+  gap: 15rem;
+  padding: 5px 10px;
+  margin: 10px auto;
+  background: rgba(255, 255, 255, 0.06);  
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(6px);
+  border-radius: 14px;
+  width: fit-content;
+  color: #ffdb85;
+}
+
+
+.nav-link{
+  color: #ffdb85;       
+  text-decoration: none;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+
+

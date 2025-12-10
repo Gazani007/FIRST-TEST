@@ -1,0 +1,23 @@
+
+body {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  margin: 100px;
+  font-family: Arial, sans-serif;
+  color: #fff4ce;
+    background-image: url(./tanjiro-kamado-6082x5416-23027.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0px;
+}
+
+.calculator-box {
+  border: 2px solid #333;   
+  padding: 24px;            
+  border-radius: 6px;       
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(6px);
+  text-align: center;       
+}

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>object</title>
+
+    <script>
+
+        let student = {
+            name:"Healthy kuttan",
+            age:22
+        }
+
+        console.log(student)
+        console.log(student.name)
+        console.log(student["age"])
+        
+        student.age=21
+        console.log(student)
+
+        student["age"]= 23
+        console.log(student)
+
+        student.address="kerala"
+        console.log(student)
+        console.log(student.address)
+
+        student.ispresent=true
+        console.log(student)
+        
+
+        delete student.ispresent
+        console.log(student)
+
+        console.log(student.ispresent)
+
+    </script>
+
+</head>
+<body>
+    
+</body>
+</html>
